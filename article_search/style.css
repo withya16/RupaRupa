@@ -1,0 +1,568 @@
+/* 모든 버튼에 흰색 테두리 적용 */
+button {
+    border: 1px solid white !important;
+}
+
+/* 사이드바 완전 제거 */
+section[data-testid="stSidebar"] {
+    display: none !important;
+}
+
+section[data-testid="stSidebar"] > div {
+    display: none !important;
+}
+
+div[data-testid="stSidebar"] {
+    display: none !important;
+}
+
+/* 사이드바 토글 버튼 제거 */
+button[data-testid="baseButton-header"] {
+    display: none !important;
+}
+
+/* 사이드바 관련 모든 요소 제거 */
+.stSidebar {
+    display: none !important;
+}
+
+.stSidebar > div {
+    display: none !important;
+}
+
+/* 메인 컨텐츠 영역을 전체 화면으로 확장 */
+.main .block-container {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+}
+
+/* 메인 컨텐츠 영역 확장 */
+.main .block-container {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+}
+
+/* 챗봇 페이지 스타일 */
+.chat-main-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.chat-page-title {
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.chat-description {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.chat-response {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    min-height: 200px;
+    border: 1px solid #e9ecef;
+}
+
+/* 홈 페이지 */
+            
+ .home-main-container {
+    max-width: 80% !important;
+    margin: 0 auto;
+    padding: 2rem;
+}
+        
+.home-main-title {
+    font-size: 5rem;
+    font-weight: bold;
+    color: black;
+    text-align: center;
+    margin-bottom: 4rem !important;    
+}
+
+.home-service-box-1 {
+    background-color: #FF6B35;
+    padding: 2rem;
+    border-radius: 15px;
+    margin: 1rem 0;
+    color: white;
+}
+
+.home-service-box-2 {
+    background-color: #F5F5F5;
+    padding: 2rem;
+    border-radius: 15px;
+    margin: 1rem 0;
+    color: black;
+}
+
+.home-service-title-1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.home-service-title-2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #FF6B35;
+    margin-bottom: 1rem;
+}
+
+.home-service-description {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.home-service-description-2 {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #333333;
+}
+
+/* 뉴스레터 페이지 */
+.news-back-button {
+    font-size: 1.5rem;
+    color: black;
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+
+.news-page-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 2rem;
+}
+
+.news-description-text {
+    font-size: 1rem;
+    color: black;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.news-content-box {
+    background-color: #F5F5F5;
+    padding: 3rem 2rem;
+    border-radius: 15px;
+    margin: 2rem 0;
+    text-align: center;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.news-placeholder-text {
+    font-size: 1.2rem;
+    color: black;
+    font-weight: 500;
+}
+
+.news-download-button {
+    background-color: #FFDAB9;
+    color: black;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 10px;
+    width: 100%;
+    margin-top: 2rem;
+    cursor: pointer;
+}
+
+.news-download-button:hover {
+    background-color: #FFCC99;
+}
+
+.news-main-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Indogo 페이지 */
+.search-back-button {
+    background-color: #F5F5F5;
+    color: black;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+.search-back-button:hover { background-color: #E0E0E0; }
+.search-page-title { font-size: 2.5rem; font-weight: bold; color: black; margin-bottom: 0.5rem; }
+.search-description-text { font-size: 1rem; color: black; line-height: 1.6; margin-bottom: 0.5rem; }
+.search-container { position: relative; margin: 1rem 0; margin-bottom: 1rem; }
+.search-bar {
+    width: 100%; padding: 1rem 3rem 1rem 1rem;
+    border: none; border-radius: 15px; background-color: #F5F5F5;
+    font-size: 1rem; outline: none;
+}
+        
+.block-container {
+    max-width: 80% !important;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+        
+.search-icon {
+    position: absolute; right: 1rem; top: 50%;
+    transform: translateY(-50%); font-size: 1.2rem; color: black;
+}
+.search-newsletter-description { font-size: 1rem; color: black; margin: 2rem 0 0.5rem 0; margin-top : 3rem}
+.search-headline-box {
+    background-color: #FFEDD5; padding: 2rem;
+    border-radius: 15px; margin: 0.5rem 0 0.5rem 0; text-align: center;
+}
+.search-headline-text { font-size: 1.5rem; font-weight: bold; color: black; }
+.search-category-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0; }
+.search-category-box {
+    background-color: #F5F5F5; padding: 1.5rem; border-radius: 15px;
+    display: flex; align-items: center; gap: 1rem;
+}
+.search-article-text { font-size: 1.5rem; font-weight: bold; color: black; }
+.search-article-text2 { font-size: 1rem; font-weight: bold; color: black; }
+
+.search-article-box {
+    background-color: #F5F5F5; padding: 1.5rem; border-radius: 15px;
+    display: block;
+    margin-top : 1rem;
+}
+
+.search-category-number { font-size: 1.5rem; font-weight: bold; color: black; min-width: 2rem; }
+.search-category-text { font-size: 1.1rem; font-weight: bold; color: black; }
+.search-main-container {width : 100%; margin: 0 auto; padding: 1rem 2rem; position: relative; }
+.search-right-sidebar {
+    position: fixed; 
+    right: 0; 
+    top: 0; 
+    height: 100vh; 
+    width: 250px;
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: flex-end;  /* center에서 flex-end로 변경 */
+    z-index: 1000;
+    padding-right: 0;  /* 추가 */
+}
+.search-character-image { width: 100px; height: auto; }
+.search-speech-bubble {
+    background-color: #F5F5F5; padding: 1rem; border-radius: 15px; margin-top: 1rem;
+    position: relative; max-width: 150px;
+}
+.search-speech-bubble::after {
+    content: ''; position: absolute; bottom: -10px; right: 20px;
+    width: 0; height: 0; border-left: 10px solid transparent;
+    border-right: 10px solid transparent; border-top: 10px solid #F5F5F5;
+}
+.search-speech-text { font-size: 0.9rem; color: black; text-align: center; }
+        
+.chatbot-container {
+    background-color: white;
+    min-height: 100vh;
+    position: relative;
+    max-width: 100% !important;
+    margin: 0 auto;
+}
+
+.back-button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.chatbot-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.chatbot-subtitle {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.chat-messages {
+    background-color: #f8f9fa;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 0;
+    min-height: 400px;
+    max-height: 500px;
+    overflow-y: auto;
+    position: relative;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.characters-container {
+    position: absolute;
+    left: -100px;
+    top: 20px;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.character-image {
+    width: 100px;
+    height: 120px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border: 3px solid white;
+}
+
+.message {
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    border-radius: 15px;
+    max-width: 80%;
+    word-wrap: break-word;
+}
+
+.user-message {
+    background-color: #e9ecef;
+    color: #333;
+    margin-left: auto;
+    text-align: right;
+}
+
+.bot-message {
+    background-color: #FFE4C4;
+    color: #333;
+    border: 1px solid #FFD7A3;
+    margin-right: auto;
+    text-align: left;
+}
+
+.message-divider {
+    border-top: 1px solid #ddd;
+    margin: 15px 0;
+    opacity: 0.5;
+}
+
+.chat-input-container {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.chat-input {
+    flex: 1;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    font-size: 16px;
+    background-color: white;
+}
+
+.send-button {
+    background-color: #F5F5F5;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: normal;
+}
+.send-button:hover {
+    background-color: #E0E0E0;
+}
+
+/* 입력창과 채팅창 연결을 위한 스타일 */
+.stTextInput > div > div > input {
+    border-top-left-radius: 0 !important;
+    border-top-right-radius: 0 !important;
+    border-top: none !important;
+}
+
+.stButton > button {
+    border-top-left-radius: 0 !important;
+    border-top-right-radius: 0 !important;
+    border-top: none !important;
+    border: 1px solid white !important;
+}
+        
+.main .block-container {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    max-width: 100% !important;
+    margin-top: 0 !important;
+}   
+
+.stApp {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+.stApp > div {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+.stHeader {
+    display: none !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Streamlit 컴포넌트 간 여백 완전 제거 */
+.stTextInput {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+.stButton {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+.stColumns {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* 컬럼 간 공백 완전 제거 */
+.stColumns > div {
+    margin: 0 !important;
+    padding: 0 !important;  
+}
+
+/* 입력창과 버튼 완전 붙이기 */
+.stTextInput > div > div > input {
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    border-right: none !important;
+}
+
+.stButton > button {
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+    border-left: none !important;
+    border: 1px solid white !important;
+}
+        
+.detail-main-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.detail-section-info {
+    font-size: 1.1rem;
+    color: #FF6B35;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+
+.detail-translated-title-box {
+    background-color: #F5F5F5;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #E0E0E0;
+}
+
+.detail-translated-title {
+    font-size: 1rem;
+    color: #333333;
+    margin-bottom: 0.5rem;
+}
+
+.detail-keywords-section {
+    margin-bottom: 1.5rem;
+}
+
+.detail-keywords-label {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 0.8rem;
+}
+
+.detail-keyword-button {
+    background-color: #FF6B35;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+}
+
+.detail-summary-section {
+    margin-bottom: 1.5rem;
+}
+
+.detail-summary-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 1rem;
+}
+
+.detail-summary-box {
+    background-color: #FDF6E3;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid #E6D7C3;
+    margin-bottom : 2rem;
+    line-height: 1.6;
+}
+
+.detail-summary-text {
+    font-size: 1rem;
+    color: #333333;
+}
+
+.detail-original-link {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #E0E0E0;
+}
+
+.detail-link-text {
+    font-size: 1rem;
+    color: #0066CC;
+    text-decoration: none;
+}
+
+.detail-link-text:hover {
+    text-decoration: underline;
+}
